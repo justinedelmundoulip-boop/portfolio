@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# CodeIgniter 4 Application Starter
+# Justine
 
 ## What is CodeIgniter?
 
