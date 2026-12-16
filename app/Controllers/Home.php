@@ -28,12 +28,16 @@ class Home extends BaseController
                         'HTML',
                         'CSS',
                         'JavaScript',
-                        'PHP'
+                        'PHP',
+                        'OOP'
                     ],
 
                     'goals' => [
                         'Systems Analyst',
                         'IS Project Manager'
+                    ],
+                    'certificate' =>[
+                        'NCII for CSS'
                     ]
                 ],
 
