@@ -72,3 +72,7 @@ Additionally, make sure that the following extensions are enabled in your PHP:
 # portfolio
 prelims
 >>>>>>> origin/main
+
+## My Portfolio Project
+
+Developed using CodeIgniter 4.
