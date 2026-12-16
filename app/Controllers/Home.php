@@ -37,7 +37,32 @@ class Home extends BaseController
                     ]
                 ],
 
-                
+                [
+                    'name' => 'Emmanuel Garcia',
+                    'age' => 20,
+                    'initials' => 'EG',
+                    'facebook' => 'https://www.facebook.com/emmanuelzk.garcia',
+                    'role' => 'Information Systems Student',
+                    'bio' => 'A dedicated Information Systems student with a strong interest in web development, game development, user interface design, and creating innovative digital solutions. Passionate about exploring emerging technologies, developing interactive applications, and designing engaging, user-friendly experiences while continuously enhancing technical and creative skills.',
+
+                    'interests' => [
+                        'Developing problem-solving and analytical skills',
+                        'Troubleshooting computer and software issues',
+                        'Gaming'
+                    ],
+
+                    'skills' => [
+                        'HTML',
+                        'CSS',
+                        'JavaScript',
+                        'PHP'
+                    ],
+
+                    'goals' => [
+                        'Software Developer',
+                        'Information Systems Specialist'
+                    ]
+                ]
             ],
 
             'project' => [
